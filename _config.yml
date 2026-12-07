@@ -1,0 +1,26 @@
+title: 人工智能学习笔记
+description: 从基础概念到大语言模型、RAG、Agent 与 AI 安全的公开学习手册。
+lang: zh-CN
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: /notes/:title/
+
+nav:
+  - title: 首页
+    url: /
+  - title: 学习地图
+    url: /notes/00-learning-map/
+  - title: 基础
+    url: /notes/01-foundations/
+  - title: 机器学习
+    url: /notes/02-machine-learning/
+  - title: 深度学习
+    url: /notes/03-deep-learning/
+  - title: 大模型
+    url: /notes/04-transformer-llm/
+  - title: 应用
+    url: /notes/05-prompt-rag-agent/
+  - title: 安全
+    url: /notes/06-evaluation-safety/
+  - title: 路线
+    url: /notes/07-practice-roadmap/
