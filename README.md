@@ -4,7 +4,11 @@
 
 ## 在线阅读
 
-部署完成后，本站地址会显示在 GitHub 仓库的 **About → Website** 中。目录和阅读顺序见 [首页](index.md)。
+正式站点：[https://wds123w.github.io/ai-notes/](https://wds123w.github.io/ai-notes/)
+
+源码仓库：[https://github.com/wds123w/ai-notes](https://github.com/wds123w/ai-notes)
+
+目录和阅读顺序见 [首页](index.md)。
 
 ## 内容目录
 
