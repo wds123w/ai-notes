@@ -91,4 +91,4 @@ permalink: /notes/07-practice-roadmap/
 4. 结果来自模型能力、检索、提示词还是数据？
 5. 去掉组件后是否还能工作，哪些部分真正必要？
 
-上一章：[评估、安全与幻觉](06-evaluation-safety.md) · 返回[学习地图](00-learning-map.md)
+上一章：[评估、安全与幻觉](06-evaluation-safety.md) · 下一章：[AI 应用实操](08-ai-applications.md) · 返回[学习地图](00-learning-map.md)

@@ -47,6 +47,8 @@ permalink: /notes/00-learning-map/
 5. 用 API 构建提示词、RAG 和简单 Agent。
 6. 为系统建立离线评估集、安全检查与成本预算。
 
+完成上述路线后，可以接着看 [AI 应用实操：Codex、API、提示词、GitHub 与 Skill](08-ai-applications.md)，把账号、接口、提问和发布串成一条完整链路。
+
 ## 三个检验问题
 
 每学完一章，试着回答：

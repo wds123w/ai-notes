@@ -20,6 +20,7 @@
 6. [提示词、RAG 与 Agent](notes/05-prompt-rag-agent.md)
 7. [评估、安全与幻觉](notes/06-evaluation-safety.md)
 8. [实践路线与资源](notes/07-practice-roadmap.md)
+9. [AI 应用实操：Codex、API、提示词、GitHub 与 Skill](notes/08-ai-applications.md)
 
 ## 本地预览
 
