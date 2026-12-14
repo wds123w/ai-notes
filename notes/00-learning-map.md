@@ -49,6 +49,8 @@ permalink: /notes/00-learning-map/
 
 完成上述路线后，可以接着看 [AI 应用实操：Codex、API、提示词、GitHub 与 Skill](08-ai-applications.md)，把账号、接口、提问和发布串成一条完整链路。
 
+课堂中的新主题会继续整理在 [课堂摘记：AI4S、MCP、Agent 与 RAG](09-ai4s-class-note-2026-12-14.md) 中。
+
 ## 三个检验问题
 
 每学完一章，试着回答：

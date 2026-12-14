@@ -21,6 +21,7 @@
 7. [评估、安全与幻觉](notes/06-evaluation-safety.md)
 8. [实践路线与资源](notes/07-practice-roadmap.md)
 9. [AI 应用实操：Codex、API、提示词、GitHub 与 Skill](notes/08-ai-applications.md)
+10. [课堂摘记：AI4S、MCP、Agent 与 RAG（2026-12-14）](notes/09-ai4s-class-note-2026-12-14.md)
 
 ## 本地预览
 
